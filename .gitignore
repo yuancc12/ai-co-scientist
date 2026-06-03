@@ -1,0 +1,37 @@
+# Virtual environments
+.venv
+venv
+
+# Python bytecode
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Build / distribution
+*.egg-info/
+dist/
+build/
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime output
+results/app_log_*.txt
+results/
+
+# Secrets & local config
+.env
+.env.local
+
+# Claude Code local settings (do not commit)
+.claude/settings.local.json
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log

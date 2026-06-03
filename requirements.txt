@@ -1,0 +1,16 @@
+openai
+anthropic
+python-dotenv
+gradio
+pydantic
+PyYAML
+requests # Added for fetching models
+sentence-transformers
+scikit-learn
+torch # Or tensorflow - required by sentence-transformers
+numpy # Often a dependency of the above, good to list explicitly
+arxiv # arXiv API integration
+feedparser # For arXiv RSS feeds
+python-dateutil # Date handling for literature search
+neo4j           # Neo4j GraphRAG connector (optional — required only if using GraphRAG features)
+pyodbc          # SQL Server connector (optional — required only if using SQL Server persistence)
